@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pro Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <header>
+        <h1>Task Dashboard</h1>
+        <input type="text" id="search" placeholder="Search tasks..." onkeyup="searchTask()">
+    </header>
+
+    <div class="form">
+        <input type="text" id="title" placeholder="Task title">
+        <input type="date" id="date">
+        
+        <select id="priority">
+            <option value="">Priority</option>
+            <option>High</option>
+            <option>Medium</option>
+            <option>Low</option>
+        </select>
+
+        <input type="text" id="category" placeholder="Category (Work, Study...)">
+        <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <div class="filters">
+        <button onclick="filterTasks('all')">All</button>
+        <button onclick="filterTasks('pending')">Pending</button>
+        <button onclick="filterTasks('completed')">Completed</button>
+    </div>
+
+    <div id="taskList" class="task-list"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

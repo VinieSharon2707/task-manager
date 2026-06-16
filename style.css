@@ -1,0 +1,139 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FULL BACKGROUND */
+body {
+    font-family: 'Segoe UI', sans-serif;
+
+    background: url('https://images.unsplash.com/photo-1501785888041-af3ef285b470') no-repeat center center/cover;
+
+    height: 100vh;
+}
+
+/* DARK OVERLAY */
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    top: 0;
+    left: 0;
+}
+
+/* MAIN CONTENT */
+.app {
+    position: relative;
+    z-index: 1;
+
+    width: 90%;
+    max-width: 900px;
+
+    margin: auto;
+    margin-top: 60px;
+
+    color: white;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+header input {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    width: 250px;
+}
+
+/* FORM */
+.form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.form input, .form select {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* BUTTON */
+.form button {
+    background: #2ecc71;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* FILTER */
+.filters {
+    margin-bottom: 20px;
+}
+
+.filters button {
+    padding: 8px 12px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* TASK LIST */
+.task-list {
+    max-height: 350px;
+    overflow-y: auto;
+}
+
+/* GLASS EFFECT CARDS */
+.task-card {
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(12px);
+
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 12px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* TEXT */
+.task-title {
+    font-weight: bold;
+}
+
+.task-meta {
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+/* BUTTONS */
+.actions button {
+    margin-left: 5px;
+    padding: 6px 10px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.actions button:nth-child(1) { background: #27ae60; color: white; }
+.actions button:nth-child(2) { background: #3498db; color: white; }
+.actions button:nth-child(3) { background: #e74c3c; color: white; }
